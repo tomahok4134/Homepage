@@ -1,0 +1,1 @@
+window.location.replace("https://tomahok4134.github.io/Homepage/ja/Home/")
