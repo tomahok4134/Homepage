@@ -1,1 +1,1 @@
-window.location.replace("https://tomahok4134.github.io/Homepage/en/Home/");
+window.location.replace("./Home/");
